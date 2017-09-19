@@ -1,4 +1,4 @@
-This is the third step to setup the server.
+This is the final step to setup the server.
 
 If you have not previously done so, please [Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server), [Configure a MySQL Database](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Configure-a-MySQL-Database) and [Setup the MySQL Database with the Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Setup-the-MySQL-Database-with-the-Server).
 
