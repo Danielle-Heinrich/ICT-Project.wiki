@@ -1,3 +1,5 @@
+This is the first step to setup the server.
+
 The following instructions for setting up the server are for a Linux environment with a public IP address.
 Other platform versions of the base server are available [here](https://github.com/tananaev/traccar/releases/tag/v3.9).
 
@@ -28,3 +30,6 @@ Verify everything is working by navigating to the browser-based interface:
 Email = admin
 
 Password = admin
+
+
+Next step: [To Configure a MySQL Database](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Configure-a-MySQL-Database)
