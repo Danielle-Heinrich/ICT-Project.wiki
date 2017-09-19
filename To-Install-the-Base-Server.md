@@ -32,4 +32,4 @@ Email = admin
 Password = admin
 
 
-Next step: [To Configure a MySQL Database](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Configure-a-MySQL-Database)
+Next step: [Configure a MySQL Database](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Configure-a-MySQL-Database)
