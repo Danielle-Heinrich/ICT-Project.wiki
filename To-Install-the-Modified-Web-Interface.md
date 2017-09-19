@@ -49,9 +49,7 @@ Add the following lines to the end of the file:
 `<entry key='event.maintenanceHandler'>false</entry>`
 
 `<entry key='database.insertPosition'>
-
     INSERT INTO positions (device_id, protocol, serverTime, time, valid, latitude, longitude, altitude, speed, course, address, other) VALUES (:deviceId, :protocol, :now, :deviceTime, :valid, :latitude, :longitude, :altitude, :speed, :course, :address, :attributes);
-
 </entry>`
 
 `<entry key='database.selectLatestPositions'>
