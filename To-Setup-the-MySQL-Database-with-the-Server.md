@@ -1,3 +1,7 @@
+This is the third step to setup the server.
+
+If you have not previously done so, please [Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server) and [Configure a MySQL Database](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Configure-a-MySQL-Database).
+
 Based on instructions found [here](https://www.traccar.org/mysql/).
 
 Ensure Traccar service is stopped:
@@ -47,3 +51,5 @@ Verify database tables have been created:
 `sql> use <DATABASE>;`
 
 `sql> show tables;`
+
+Next step: [Install the Modified Web Interface](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Modified-Web-Interface)
