@@ -30,6 +30,8 @@ If you want to capture the traffic forwarded to <PORT2> and save as a PCAP file:
 
 `tcpdump -vv -i lo -w <FILENAME>.pcap udp port <PORT2>`
 
+![](https://github.com/Danielle-Heinrich/ICT-Project/blob/master/Capture.PNG?raw=true)
+
 Alternatively, if you want to capture the traffic forwarded to <PORT2> and forward it to an external server, use the following. The external server must be listening on the port that the feed is forwarding to:
 
 `tcpdump -vv -i lo w – udp port <PORT2> | nc <EXTERNAL SERVER IP ADDRESS> <EXTERNAL SERVER PORT>`
@@ -37,3 +39,5 @@ Alternatively, if you want to capture the traffic forwarded to <PORT2> and forwa
 You can verify this is working by listening on an external server and feeding the input to a PCAP file
 
 `sudo nc -lkv <EXTERNAL SERVER PORT> > <FILENAME>.pcap`
+
+![](https://github.com/Danielle-Heinrich/ICT-Project/blob/master/Capture2.png?raw=true)
