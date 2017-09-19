@@ -10,13 +10,13 @@ Login to MySQL:
 
 `mysql -u root -p`
 
-Create a new user that will be used by the server to access the database, replacing <USERNAME> and <PASSWORD> as appropriate:
+Create a new user that will be used by the server to access the database, replacing `<USERNAME>` and `<PASSWORD>` as appropriate:
 
 `sql> create user ‘<USERNAME>’@’%’ identified by ‘<PASSWORD>’;`
 
 `sql> create user ‘<USERNAME>’@’localhost’ identified by ‘<PASSWORD>’;`
 
-Create a database, replacing <DATABASE> with an appropriate database name:
+Create a database, replacing `<DATABASE>` with an appropriate database name:
 
 `sql> create database <DATABASE>`
 
