@@ -20,13 +20,13 @@ Delete or comment out the following lines:
 
 Add the following lines, where `<DATABASE>` is the name of the database created, `<USERNAME>` is the name of the database user created, and `<PASSWORD>` is the password of the user created:
 
-`<entry key='database.driver'>com.mysql.jdbc.Driver</entry>
+`<entry key='database.driver'>com.mysql.jdbc.Driver</entry>`
 
-<entry key='database.url'>jdbc:mysql://localhost:3306/<DATABASE>?allowMultiQueries=true&amp;autoReconnect=true&amp;useUnicode=yes&amp;characterEncoding=UTF-8&amp;sessionVariables=sql_mode=''</entry>
+`<entry key='database.url'>jdbc:mysql://localhost:3306/<DATABASE>?allowMultiQueries=true&amp;autoReconnect=true&amp;useUnicode=yes&amp;characterEncoding=UTF-8&amp;sessionVariables=sql_mode=''</entry>`
 
-<entry key='database.user'><USERNAME></entry> 
+`<entry key='database.user'><USERNAME></entry>`
 
-<entry key='database.password'><PASSWORD></entry>`
+`<entry key='database.password'><PASSWORD></entry>`
 
 Start the service:
 
