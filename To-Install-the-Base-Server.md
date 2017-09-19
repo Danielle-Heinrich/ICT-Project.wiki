@@ -8,13 +8,23 @@ If you do not currently have Java runtime installed, install it.
 If you do not currently have a file extraction program, install one.
 
 In a directory of your choice, download and unzip the Traccar Server (v3.9):
+
 `wget "https://github.com/tananaev/traccar/releases/download/v3.9/traccar-linux-3.9.zip"`
+
 `unzip traccar-linux-3.9.zip`
+
 Run the installer:
+
 `./traccar.run`
+
 Start the service:
+
 `/opt/traccar/bin/startDaemon.sh`
+
 Verify everything is working by navigating to the browser-based interface:
+
 `http://<SERVER IP ADDRESS>:8082`
+
 Email = admin
+
 Password = admin
