@@ -20,7 +20,7 @@ From the Android Studio website:
 
 >Note: Some network providers do not allow users to install apps from unknown sources.
 
-Once this step is complete, simply download the [apk](https://github.com/Danielle-Heinrich/ICT-Project/blob/master/traccar-client-release.apk) file onto the chosen device and open it to install the application.
+Once this step is complete, simply download the [apk](https://github.com/Danielle-Heinrich/ICT-Project/raw/master/traccar-client-release.apk)  file onto the chosen device and open it to install the application.
 
 Once installed, you can configure the application to work with the server.
 
