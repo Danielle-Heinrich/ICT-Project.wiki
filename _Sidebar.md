@@ -3,15 +3,15 @@
 [Installing and Configuring](https://github.com/Danielle-Heinrich/ICT-Project/wiki/Android-Application)
 
 
-### Server Setup
+### Server Setup (to be completed in order)
 
-[To Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server)
+1. [To Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server)
 
-[To Configure a MySQL Database](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Configure-a-MySQL-Database)
+2. [To Configure a MySQL Database](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Configure-a-MySQL-Database)
 
-[To Setup the MySQL Database with the Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Setup-the-MySQL-Database-with-the-Server)
+3. [To Setup the MySQL Database with the Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Setup-the-MySQL-Database-with-the-Server)
 
-[To Install the Modified Web Interface](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Modified-Web-Interface)
+4. [To Install the Modified Web Interface](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Modified-Web-Interface)
 
 ### Using the Server
 
