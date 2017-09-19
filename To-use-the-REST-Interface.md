@@ -10,7 +10,7 @@ Example:
 
 List all tracked devices:
 
-`http:// <SERVER IP ADDRESS>:8082/traccar/rest/getDevices`
+`http://<SERVER IP ADDRESS>:8082/traccar/rest/getDevices`
 
 Get all location data messages in TLT-2H protocol format (where `<FROM>` is the starting time and `<TO>` is the ending time):
 
