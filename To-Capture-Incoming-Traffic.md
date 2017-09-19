@@ -2,7 +2,7 @@ Initially, devices forwarded their location data to a port used by the Traccar s
 
 ![](https://github.com/Danielle-Heinrich/ICT-Project/blob/master/Capture3.PNG?raw=true)
 
-If you want to capture and forward data while running Traccar, you will need to configure your devices to forward to a port which is not currently in use by the server (which includes the Traccar service).
+If you want to capture and forward data while running Traccar, you will need to configure your devices to forward to a port which is not currently in use by the server (which includes ports utilised by Traccar).
 
 You will need to ensure ingress and egress access to the chosen unused port (check your firewall rules and access and security settings for cloud-based environments).
 
