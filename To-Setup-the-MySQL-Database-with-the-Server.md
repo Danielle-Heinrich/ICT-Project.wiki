@@ -10,13 +10,13 @@ Open the following file with a text editor of your choice:
 
 Delete or comment out the following lines:
 
-`<entry key='database.driver'>org.h2.Driver</entry>
+`<entry key='database.driver'>org.h2.Driver</entry>`
 
-<entry key='database.url'>jdbc:h2:/home/user/Documents/traccar/target/database</entry>
+`<entry key='database.url'>jdbc:h2:/home/user/Documents/traccar/target/database</entry>`
 
-<entry key='database.user'>sa</entry>
+`<entry key='database.user'>sa</entry>`
 
-<entry key='database.password'></entry>`
+`<entry key='database.password'></entry>`
 
 Add the following lines, where `<DATABASE>` is the name of the database created, `<USERNAME>` is the name of the database user created, and `<PASSWORD>` is the password of the user created:
 
