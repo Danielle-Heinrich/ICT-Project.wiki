@@ -1,6 +1,10 @@
 Based on instructions found [here](http://traccar.litvak.su/features/rest-api.html).
 
-All REST requests must be prefaced by an initial login:
+All REST requests must be prefaced by an initial login (where `<USERNAME>` is the user name and `<PASSWORD>` is the password to access the web interface):
+
+`http://<SERVER IP ADDRESS>:8082/traccar/rest/login?payload=["<USERNAME>","<PASSWORD>"]`
+
+Example:
 
 `http://<SERVER IP ADDRESS>:8082/traccar/rest/login?payload=["admin","admin"]`
 
