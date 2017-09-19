@@ -1,0 +1,12 @@
+The following instructions for setting up the server are for a Linux environment with a public IP address.
+Other versions of the base server are available [here](https://github.com/tananaev/traccar/releases/tag/v3.9).
+
+You will need to ensure ingress and egress access to ports 8082 and 5030 at a minimum (check your firewall rules and access and security settings for cloud-based environments).
+
+If you do not currently have Java runtime installed, install it.
+
+If you do not currently have a file extraction program, install one.
+
+In a directory of your choice, download and unzip the Traccar Server (v3.9):
+`wget "https://github.com/tananaev/traccar/releases/download/v3.9/traccar-linux-3.9.zip"`
+`unzip traccar-linux-3.9.zip`
