@@ -1,6 +1,6 @@
 This is the second step to setup the server.
 
-If you have not previously done so, please [Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server)
+If you have not previously done so, please [Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server).
 
 If you do not currently have MySQL installed, install it.
 
