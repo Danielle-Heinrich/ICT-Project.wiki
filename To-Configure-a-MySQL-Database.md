@@ -1,6 +1,6 @@
 This is the second step to setup the server.
 
-If you have not previously done so, please [Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server).
+If you have not previously done so, please [Install the Base Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Install-the-Base-Server)
 
 If you do not currently have MySQL installed, install it.
 
@@ -36,4 +36,4 @@ Check your user grants:
 
 `show grants for ‘<USERNAME>’@’localhost’;`
 
-Next step: [To Setup the MySQL Database with the Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Setup-the-MySQL-Database-with-the-Server)
+Next step: [Setup the MySQL Database with the Server](https://github.com/Danielle-Heinrich/ICT-Project/wiki/To-Setup-the-MySQL-Database-with-the-Server)
