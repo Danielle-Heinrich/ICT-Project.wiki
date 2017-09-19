@@ -9,7 +9,7 @@ If you do not currently have a file extraction program, install one.
 
 In a directory of your choice, download and unzip the Traccar Server (v3.9):
 
-`wget "https://github.com/tananaev/traccar/releases/download/v3.9/traccar-linux-3.9.zip"`
+`wget "https://github.com/Danielle-Heinrich/ICT-Project/raw/master/traccar-linux-3.9.zip"`
 
 `unzip traccar-linux-3.9.zip`
 
