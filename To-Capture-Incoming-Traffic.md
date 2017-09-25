@@ -30,7 +30,7 @@ Start the service:
 
 `/opt/traccar/bin/startDaemon.sh`
 
-If you want to capture the traffic forwarded to <PORT2> and save as a PCAP file:
+If you want to capture the traffic forwarded to `<PORT2>` and save as a PCAP file:
 
 `tcpdump -vv -i lo -w <FILENAME>.pcap udp port <PORT2>`
 
